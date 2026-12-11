@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+azure-ai-documentintelligence
+azure-core
+openai
+python-dotenv
+pymupdf
+json
